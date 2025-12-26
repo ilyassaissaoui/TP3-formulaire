@@ -19,3 +19,16 @@
 /assets/vendor/
 ###< symfony/asset-mapper ###
 /.idea
+
+/assets
+/bin
+/config
+/infra
+/migrations
+/src/Entity
+/Repository
+/tests
+/tp3
+/translations
+/var
+/vendor
